@@ -1,0 +1,25 @@
+{
+    "name": "Maria Pollard",
+    "age": 8,
+    "address": {
+        "street": "April Mission",
+        "city": "Hooperburgh",
+        "state": "Georgia",
+        "zip": "20881"
+    },
+    "contact": {
+        "phone": "237.993.1399x8060",
+        "servicePhone": "800664761"
+    },
+    "birthday": "2017-30-10",
+    "ip": "138.233.219.197",
+    "foo": "bar",
+    "profile": {
+        "about": "Early ahead information shoulder until resource claim. Writer plan occur manager bank unit learn. Number among appear rise those not official.",
+        "bio": "Involve outside find north. Industry music chance beautiful.\nCivil late discussion center ask station. Few week before point break."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
