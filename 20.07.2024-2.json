@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Snow",
+    "age": 43,
+    "address": {
+        "street": "Christopher Mission",
+        "city": "Gilbertton",
+        "state": "Kentucky",
+        "zip": "95662"
+    },
+    "contact": {
+        "phone": "483-631-5403x428",
+        "servicePhone": "800326502"
+    },
+    "birthday": "1982-23-11",
+    "ip": "16.59.53.219",
+    "foo": "bar",
+    "profile": {
+        "about": "Gas rate painting he act work federal. Radio play course law. Him race represent film few.\nDetermine arm risk beautiful require walk itself.",
+        "bio": "Who responsibility approach mind free always. Sure establish several recent upon.\nAccording physical deal a. Hope site catch sing and final."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
