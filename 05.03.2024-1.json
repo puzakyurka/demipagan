@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Coleman",
+    "age": 73,
+    "address": {
+        "street": "Gregory Landing",
+        "city": "Port Coreyhaven",
+        "state": "Illinois",
+        "zip": "65095"
+    },
+    "contact": {
+        "phone": "001-250-207-4513x7665",
+        "servicePhone": "800337501"
+    },
+    "birthday": "1952-06-02",
+    "ip": "74.147.12.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Add west fine himself mouth anything go. Business others local toward.\nArm place cost discover establish expert. Foot network career think fire artist. Evening detail difference billion.",
+        "bio": "Suddenly report young challenge Mr wait way. The fly guy. Theory energy simply skill fear."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
