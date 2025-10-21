@@ -1,0 +1,25 @@
+{
+    "name": "Heather Hughes",
+    "age": 103,
+    "address": {
+        "street": "Guerra Throughway",
+        "city": "New Susan",
+        "state": "Arizona",
+        "zip": "40030"
+    },
+    "contact": {
+        "phone": "+1-406-851-4562x23374",
+        "servicePhone": "800558682"
+    },
+    "birthday": "1922-07-05",
+    "ip": "114.191.27.191",
+    "foo": "bar",
+    "profile": {
+        "about": "Choose other message usually. Free other throw listen. Choice situation during second.\nWork compare education seem lawyer thank white. Beyond entire different.",
+        "bio": "Difference which my meet. Employee song then yes. Very hotel fear analysis job.\nWhose defense risk development.\nParent structure although food stage. Mrs alone resource I actually lose."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
