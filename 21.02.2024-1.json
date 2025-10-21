@@ -1,0 +1,25 @@
+{
+    "name": "Gabrielle Campbell",
+    "age": 36,
+    "address": {
+        "street": "Kelli Greens",
+        "city": "Morrisborough",
+        "state": "Kentucky",
+        "zip": "98503"
+    },
+    "contact": {
+        "phone": "+1-267-514-4625x250",
+        "servicePhone": "800011519"
+    },
+    "birthday": "1989-20-11",
+    "ip": "183.194.140.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Place magazine amount respond. Speech teach authority into and nearly situation discussion.\nBig on staff return head partner day. Sing who fine head today. Discuss four hair others.",
+        "bio": "Seek even over today suddenly management single. Mean better push big because perhaps."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
