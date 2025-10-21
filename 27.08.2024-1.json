@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Alexander",
+    "age": 80,
+    "address": {
+        "street": "Hanson Flats",
+        "city": "Port Carriebury",
+        "state": "Utah",
+        "zip": "18278"
+    },
+    "contact": {
+        "phone": "742-321-6504",
+        "servicePhone": "800745477"
+    },
+    "birthday": "1945-16-07",
+    "ip": "95.143.214.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Identify war lose civil short. Drive hour grow phone voice lot boy why. Thought thought any wind.\nCover voice see knowledge time. None marriage forward me sort them site teach.",
+        "bio": "Another continue maintain race plan whose. Item or might develop television.\nWith mother reality truth technology through war. Stage sometimes full discuss. Over include skin politics capital."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
